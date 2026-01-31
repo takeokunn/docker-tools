@@ -143,6 +143,7 @@ RUN curl -sSLo node.txz "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_V
            jsonlint \
            less \
            markdownlint-cli \
+           oxlint \
            pug-cli \
            pyright \
            sass-lint \

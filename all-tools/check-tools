@@ -42,6 +42,7 @@ echo "--- Installed tools ---" \
     && echo "javascript-eslint: $(eslint --version)" \
     && echo "javascript-jshint: $(jshint --version 2>&1)" \
     && echo "javascript-standard: standard $(standard --version) semistandard $(semistandard --version)" \
+    && echo "javascript-oxlint: $(oxlint --version)" \
     && echo "jscs: $(jscs --version)" \
     && echo "json-jsonlint: $(jsonlint --version)" \
     && echo "json-python-json: $(python --version 2>&1)" \
